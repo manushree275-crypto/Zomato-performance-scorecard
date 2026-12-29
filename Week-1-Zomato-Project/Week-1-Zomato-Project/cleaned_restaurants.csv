@@ -1,0 +1,61 @@
+restaurant_id,restaurant_name,cuisine,area
+RST0001,Spice House,North Indian,Indiranagar
+RST0002,Curry House,Fast Food,Indiranagar
+RST0003,Urban House,Biryani,Koramangala
+RST0004,Royal House,Fast Food,Jayanagar
+RST0005,Green House,Fast Food,Whitefield
+RST0006,Coastal House,Fast Food,Whitefield
+RST0007,Tandoor House,Chinese,Jayanagar
+RST0008,Masala House,Biryani,Koramangala
+RST0009,Bowl House,North Indian,Jayanagar
+RST0010,Dosa House,Biryani,HSR
+RST0011,Spice Kitchen,South Indian,HSR
+RST0012,Curry Kitchen,Chinese,HSR
+RST0013,Urban Kitchen,North Indian,Indiranagar
+RST0014,Royal Kitchen,North Indian,Jayanagar
+RST0015,Green Kitchen,Fast Food,Koramangala
+RST0016,Coastal Kitchen,Biryani,Koramangala
+RST0017,Tandoor Kitchen,South Indian,HSR
+RST0018,Masala Kitchen,South Indian,Whitefield
+RST0019,Bowl Kitchen,Chinese,Koramangala
+RST0020,Dosa Kitchen,Biryani,Koramangala
+RST0021,Spice Corner,Biryani,HSR
+RST0022,Curry Corner,North Indian,Whitefield
+RST0023,Urban Corner,Chinese,Koramangala
+RST0024,Royal Corner,Biryani,Indiranagar
+RST0025,Green Corner,North Indian,HSR
+RST0026,Coastal Corner,Biryani,Koramangala
+RST0027,Tandoor Corner,North Indian,Indiranagar
+RST0028,Masala Corner,Fast Food,HSR
+RST0029,Bowl Corner,South Indian,Whitefield
+RST0030,Dosa Corner,Biryani,Whitefield
+RST0031,Spice Junction,Biryani,Indiranagar
+RST0032,Curry Junction,South Indian,Koramangala
+RST0033,Urban Junction,South Indian,Jayanagar
+RST0034,Royal Junction,Fast Food,HSR
+RST0035,Green Junction,South Indian,HSR
+RST0036,Coastal Junction,South Indian,Indiranagar
+RST0037,Tandoor Junction,Fast Food,HSR
+RST0038,Masala Junction,Fast Food,Indiranagar
+RST0039,Bowl Junction,South Indian,Indiranagar
+RST0040,Dosa Junction,Chinese,Indiranagar
+RST0041,Spice Express,South Indian,Jayanagar
+RST0042,Curry Express,Biryani,Whitefield
+RST0043,Urban Express,North Indian,Indiranagar
+RST0044,Royal Express,South Indian,Koramangala
+RST0045,Green Express,Chinese,Indiranagar
+RST0046,Coastal Express,Chinese,Whitefield
+RST0047,Tandoor Express,Chinese,Whitefield
+RST0048,Masala Express,Chinese,Koramangala
+RST0049,Bowl Express,North Indian,Whitefield
+RST0050,Dosa Express,Biryani,HSR
+RST0051,Spice Table,North Indian,HSR
+RST0052,Curry Table,South Indian,Whitefield
+RST0053,Urban Table,Chinese,HSR
+RST0054,Royal Table,South Indian,Jayanagar
+RST0055,Green Table,Biryani,Jayanagar
+RST0056,Coastal Table,Chinese,Indiranagar
+RST0057,Tandoor Table,Fast Food,HSR
+RST0058,Masala Table,South Indian,Whitefield
+RST0059,Bowl Table,South Indian,Koramangala
+RST0060,Dosa Table,South Indian,Jayanagar

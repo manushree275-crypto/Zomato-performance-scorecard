@@ -1,0 +1,45 @@
+
+ZOMATO CLONE STARTUP - BUSINESS INSIGHTS
+
+1. ORDER VOLUME
+The restaurant with the highest order volume is
+Tandoor Table with
+454 orders.
+
+The lowest order volume is recorded by
+Spice Kitchen with
+360 orders.
+
+2. CUSTOMER RATINGS
+The overall average customer rating is
+3.42 out of 5.
+
+The highest-rated restaurant is
+Royal Express with
+4.35 stars.
+
+The lowest-rated restaurant is
+Spice Kitchen with
+1.79 stars.
+
+3. REFUND PERFORMANCE
+The overall refund rate is 3.86%.
+
+The highest refund rate is recorded by
+Spice Kitchen at
+13.89%.
+
+4. DELIVERY-TIME CONSISTENCY
+Spice Kitchen has the highest
+delivery-time variation, with a standard deviation of
+19.68 minutes.
+
+A higher standard deviation indicates less consistent
+delivery times.
+
+5. DATA LIMITATION
+Some customer ratings are missing. Rating analysis
+uses available ratings only.
+
+Total restaurants analysed: 60
+Total orders analysed: 24000

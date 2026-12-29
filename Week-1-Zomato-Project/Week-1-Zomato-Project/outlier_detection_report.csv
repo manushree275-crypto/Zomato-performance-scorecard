@@ -1,0 +1,5 @@
+Column,Lower Limit,Upper Limit,Outlier Count
+order_value_inr,-17.5,762.5,720
+promised_minutes,35.0,35.0,0
+delivery_minutes,13.0,53.0,671
+refund_amount_inr,0.0,0.0,927

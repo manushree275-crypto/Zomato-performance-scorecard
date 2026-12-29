@@ -1,0 +1,7 @@
+Metric,Before Cleaning,After Cleaning
+Restaurants,60,60
+Orders,24000,24000
+Missing values (all columns),7279,7279
+Duplicate restaurant rows,0,0
+Duplicate order rows,0,0
+Missing ratings,7279,7279
