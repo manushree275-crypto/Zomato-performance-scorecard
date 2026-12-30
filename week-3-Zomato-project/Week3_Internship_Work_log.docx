@@ -1,0 +1,12 @@
+# Week 3 – Internship Work Log
+
+During Week 3, I completed the restaurant performance scorecard using Excel and Python. I created colour-coded performance bands, identified the top 10 and bottom 10 restaurants, and prepared business insights based on restaurant performance. I also documented the analysis methodology and cross-validated the results using SQL.
+
+I developed a Power BI dashboard containing five KPI cards and charts to analyse restaurant order volume, customer ratings and refund rates. I captured screenshots as working evidence, updated the acceptance criteria checklist and uploaded the completed project files to GitHub.
+
+**Tools and Technologies Used:**
+- Microsoft Excel
+- Power BI
+- Python
+- SQL (SQLite)
+- Git and GitHub
